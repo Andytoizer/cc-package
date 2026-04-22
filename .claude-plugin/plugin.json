@@ -1,0 +1,12 @@
+{
+  "name": "cc-package",
+  "version": "0.1.0",
+  "description": "Package a working project into a clean, shareable GitHub repo with a guided Claude Code onboarding experience.",
+  "author": {
+    "name": "Andy Toizer",
+    "url": "https://www.linkedin.com/in/andy-toizer/"
+  },
+  "homepage": "https://github.com/Andytoizer/cc-package",
+  "license": "MIT",
+  "keywords": ["claude-code", "skill", "package", "open-source", "github", "onboarding"]
+}
